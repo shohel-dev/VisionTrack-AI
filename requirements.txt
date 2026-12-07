@@ -1,0 +1,15 @@
+# VisionTrack AI Dependencies (CPU-optimized for Windows)
+# Install PyTorch CPU wheels first or use --extra-index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch>=2.2.0,<2.7.0
+torchvision>=0.17.0,<0.22.0
+ultralytics>=8.3.0,<8.4.0
+opencv-python>=4.9.0,<4.12.0
+numpy>=1.26.0,<2.2.0
+scipy>=1.11.0,<1.16.0
+pandas>=2.1.0,<2.3.0
+plotly>=5.18.0,<6.1.0
+streamlit>=1.35.0,<1.45.0
+Pillow>=10.0.0,<12.0.0
+pytest>=8.0.0,<9.0.0

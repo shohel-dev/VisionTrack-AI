@@ -1,0 +1,53 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Model weights (downloaded at runtime)
+*.pt
+*.pth
+*.onnx
+*.engine
+*.weights
+
+# Local data, temporary uploads, and generated exports
+data/*
+!data/.gitkeep
+exports/*
+!exports/.gitkeep
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wmv
+*.webm
+*.csv
+*.json
+!package.json
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+
+# Internal agent tooling and audit notes (kept separate from shipped repo)
+.agents/
+UNSLOP-AUDIT.md
